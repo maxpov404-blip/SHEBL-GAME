@@ -1,4 +1,5 @@
 [app]
+android.accept_sdk_license = True
 title = SHEBL GAME
 package.name = sheblgame
 package.domain = org.shebl
